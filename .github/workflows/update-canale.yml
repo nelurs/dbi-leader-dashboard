@@ -1,0 +1,24 @@
+name: Update canale-ro.m3u
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge playlists
+        run: python3 canale/merge.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add canale/canale-ro.m3u
+          git diff --cached --quiet || git commit -m "Update canale-ro.m3u"
+          git push
