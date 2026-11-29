@@ -19,6 +19,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add canale/canale-ro.m3u
+          git add canale/canale-ro.m3u canale/canale-ro.m3u8 canale/canale-ro.json
           git diff --cached --quiet || git commit -m "Update canale-ro.m3u"
           git push
