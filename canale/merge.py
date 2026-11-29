@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuilds canale-ro.m3u: base.m3u (curated) + new streams from iptv-org & Free-TV, deduped by URL.
 Runs daily via GitHub Actions (.github/workflows/update-canale.yml). Stdlib only."""
-import re, sys, urllib.request
+import json, re, sys, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -51,7 +51,18 @@ def main():
                 have.add(k); added += 1
                 out.append(f'#EXTINF:-1 group-title="Noi de pe GitHub",{clean(name)}')
                 out.append(url)
-    (HERE / "canale-ro.m3u").write_text("\n".join(out) + "\n", encoding="utf-8")
+    text = "\n".join(out) + "\n"
+    (HERE / "canale-ro.m3u").write_text(text, encoding="utf-8")
+    (HERE / "canale-ro.m3u8").write_text(text, encoding="utf-8")
+    entries = []
+    lines = text.splitlines()
+    for i, ln in enumerate(lines):
+        if ln.startswith("#EXTINF"):
+            m = re.search(r'group-title="([^"]*)"', ln)
+            entries.append({"name": ln.rsplit(",", 1)[-1],
+                            "group": m.group(1) if m else "Altele",
+                            "url": lines[i + 1]})
+    (HERE / "canale-ro.json").write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"base={len(base)} added={added} total={len(base) + added}")
 
 if __name__ == "__main__":
