@@ -755,6 +755,11 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8"
  },
  {
+  "name": "AntenaSport",
+  "group": "Sport",
+  "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
+ },
+ {
   "name": "Formula 1 AntenaPlay",
   "group": "Sport",
   "url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8"
@@ -840,16 +845,6 @@
   "url": "https://live.unutv.md/hls/unutv/index.m3u8"
  },
  {
-  "name": "Acasa",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
- },
- {
-  "name": "Acasa Gold",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
- },
- {
   "name": "AMC Europe Romania (576i)",
   "group": "Noi de pe GitHub",
   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
@@ -873,6 +868,11 @@
   "name": "Chefi.ro HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
+ },
+ {
+  "name": "Disney Channel (Bulgaria) (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://87.120.179.187:8000/play/a010"
  },
  {
   "name": "Eurosport 1 Romania",
@@ -935,11 +935,6 @@
   "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
  },
  {
-  "name": "MISA TV Czech (576i) [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
- },
- {
   "name": "MISA TV English (576i)",
   "group": "Noi de pe GitHub",
   "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
@@ -1000,29 +995,9 @@
   "url": "http://89.44.231.73:7000/primatv"
  },
  {
-  "name": "Pro Arena",
+  "name": "Radio ZU",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0"
- },
- {
-  "name": "Pro Cinema",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0"
- },
- {
-  "name": "PRO TV HD",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0"
- },
- {
-  "name": "PRO TV International",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0"
- },
- {
-  "name": "PROTV News",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0"
+  "url": "https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8"
  },
  {
   "name": "ROTV Valencia",
@@ -1075,11 +1050,6 @@
   "url": "http://91.235.165.117:8001/play/a08f/index.m3u8"
  },
  {
-  "name": "Traditional TV",
-  "group": "Noi de pe GitHub",
-  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
- },
- {
   "name": "Travel Mix 4K (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08c/index.m3u8"
@@ -1113,11 +1083,6 @@
   "name": "Viasat Kino (Ukraine) Romania",
   "group": "Noi de pe GitHub",
   "url": "https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8"
- },
- {
-  "name": "Voyo Events (576i) [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0"
  },
  {
   "name": "Voyo Sport 1",

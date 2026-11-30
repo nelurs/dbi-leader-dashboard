@@ -301,6 +301,8 @@ https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.
 https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
 #EXTINF:-1 group-title="Sport",AntenaPlay Events
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1 group-title="Sport",AntenaSport
+https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 #EXTINF:-1 group-title="Sport",Formula 1 AntenaPlay
 https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8
 #EXTINF:-1 group-title="Sport",Formula 2 AntenaPlay
@@ -335,10 +337,6 @@ https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 https://realitatealive.md/tv/rlive.m3u8
 #EXTINF:-1 group-title="Știri",UNU TV
 https://live.unutv.md/hls/unutv/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Acasa
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="Noi de pe GitHub",Acasa Gold
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0
 #EXTINF:-1 group-title="Noi de pe GitHub",AMC Europe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Antena 3 CNN HD (1080i)
@@ -349,6 +347,8 @@ https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Chefi.ro HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Disney Channel (Bulgaria) (576i)
+http://87.120.179.187:8000/play/a010
 #EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 1 Romania
 http://89.44.231.73:7000/eurosport
 #EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 2 Romania
@@ -373,8 +373,6 @@ http://91.235.165.117:8001/play/a01p/index.m3u8
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",MISA TV
 https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV Czech (576i) [Not 24/7]
-https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",MISA TV English (576i)
 https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",MISA TV Hungarian (576i)
@@ -399,16 +397,8 @@ http://91.235.165.117:8001/play/a07z/index.m3u8
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Prima TV (Romania)
 http://89.44.231.73:7000/primatv
-#EXTINF:-1 group-title="Noi de pe GitHub",Pro Arena
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="Noi de pe GitHub",Pro Cinema
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="Noi de pe GitHub",PRO TV HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="Noi de pe GitHub",PRO TV International
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="Noi de pe GitHub",PROTV News
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio ZU
+https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",ROTV Valencia
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Sangeorz TV
@@ -429,8 +419,6 @@ http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 http://88.212.7.14/live/fishing_hun/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",TLC (Romania) (576i)
 http://91.235.165.117:8001/play/a08f/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Traditional TV
-http://83.103.149.75:8085/udp/239.30.0.9:4000
 #EXTINF:-1 group-title="Noi de pe GitHub",Travel Mix 4K (576i)
 http://91.235.165.117:8001/play/a08c/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",TV Buzau
@@ -445,8 +433,6 @@ http://89.38.8.130:39443
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Viasat Kino (Ukraine) Romania
 https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Voyo Events (576i) [Not 24/7]
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0
 #EXTINF:-1 group-title="Noi de pe GitHub",Voyo Sport 1
 http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Warner TV (Romania) (576i)
