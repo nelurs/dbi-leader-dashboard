@@ -875,6 +875,11 @@
   "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
  },
  {
+  "name": "Alba Carolina TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
+ },
+ {
   "name": "AMC Europe Romania (576i)",
   "group": "Noi de pe GitHub",
   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
@@ -888,6 +893,11 @@
   "name": "Antena 3 CNN HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8"
+ },
+ {
+  "name": "Ardeal TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://kick.n4ri.xyz/ardealtv/index.m3u8"
  },
  {
   "name": "AXN CEE Romania",
@@ -943,6 +953,11 @@
   "name": "FILMBOX+ Emotion Romania",
   "group": "Noi de pe GitHub",
   "url": "https://onyx1.mofta1.cfd/fboye/usergendlg8sl1ks0tv7sr8n.m3u8"
+ },
+ {
+  "name": "Gorj TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8"
  },
  {
   "name": "H!t Music Channel (Romania) (576i)",
@@ -1108,6 +1123,11 @@
   "name": "ROTV Valencia",
   "group": "Noi de pe GitHub",
   "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
+ },
+ {
+  "name": "Salajeanul INFO",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8"
  },
  {
   "name": "Sangeorz TV",
