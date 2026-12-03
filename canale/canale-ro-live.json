@@ -275,16 +275,6 @@
   "url": "https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8"
  },
  {
-  "name": "Radio Romania Oltenia-Craiova",
-  "group": "General;Music",
-  "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
- },
- {
-  "name": "Radio Romania Targu Mures",
-  "group": "General;Music",
-  "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
- },
- {
   "name": "TVR Folclor",
   "group": "General;Music",
   "url": "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8"
@@ -695,6 +685,11 @@
   "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8"
  },
  {
+  "name": "Alfa Omega TV",
+  "group": "Religioase",
+  "url": "https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8"
+ },
+ {
   "name": "Credo TV",
   "group": "Religioase",
   "url": "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8"
@@ -750,24 +745,9 @@
   "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
  },
  {
-  "name": "Formula 1 AntenaPlay",
-  "group": "Sport",
-  "url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8"
- },
- {
-  "name": "Formula 2 AntenaPlay",
-  "group": "Sport",
-  "url": "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8"
- },
- {
   "name": "NBA AntenaPlay",
   "group": "Sport",
   "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
- },
- {
-  "name": "NHL AntenaPlay",
-  "group": "Sport",
-  "url": "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8"
  },
  {
   "name": "Sport Total FM",
@@ -835,6 +815,16 @@
   "url": "https://live.unutv.md/hls/unutv/index.m3u8"
  },
  {
+  "name": "Acasa",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a024/index.m3u8"
+ },
+ {
+  "name": "Acasa Gold",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
+ },
+ {
   "name": "Alba Carolina TV",
   "group": "Noi de pe GitHub",
   "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
@@ -870,6 +860,11 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
  },
  {
+  "name": "Digi 4K",
+  "group": "Noi de pe GitHub",
+  "url": "http://92.5.166.217:3000/direct/2467663593"
+ },
+ {
   "name": "Disney Channel (Bulgaria) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://87.120.179.187:8000/play/a010"
@@ -893,6 +888,16 @@
   "name": "Favorit TV2 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a00o/index.m3u8"
+ },
+ {
+  "name": "Formula 1 AntenaPlay[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
+ },
+ {
+  "name": "Formula 2 AntenaPlay[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8"
  },
  {
   "name": "Gorj TV",
@@ -935,24 +940,19 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
  },
  {
-  "name": "MISA TV",
+  "name": "Mooz Dance HD",
   "group": "Noi de pe GitHub",
-  "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+  "url": "http://91.235.165.117:8001/play/a07s/index.m3u8"
  },
  {
-  "name": "MISA TV Czech (576i) [Not 24/7]",
+  "name": "Mooz Hits",
   "group": "Noi de pe GitHub",
-  "url": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
+  "url": "http://91.235.165.117:8001/play/a06g/index.m3u8"
  },
  {
-  "name": "MISA TV English (576i)",
+  "name": "Mooz Ro!",
   "group": "Noi de pe GitHub",
-  "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
- },
- {
-  "name": "MISA TV Hungarian (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
+  "url": "http://91.235.165.117:8001/play/a06f/index.m3u8"
  },
  {
   "name": "Music Channel SD (576i)",
@@ -963,6 +963,16 @@
   "name": "National Geographic Wild (Romania)",
   "group": "Noi de pe GitHub",
   "url": "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+ },
+ {
+  "name": "National TV2 (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
+ },
+ {
+  "name": "NHL AntenaPlay[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
  },
  {
   "name": "Nick Jr. (Romania) (576i)",
@@ -1005,9 +1015,49 @@
   "url": "http://89.44.231.73:7000/primatv"
  },
  {
+  "name": "Pro Arena HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
+ },
+ {
+  "name": "PRO TV HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a08s/index.m3u8"
+ },
+ {
+  "name": "PRO TV International",
+  "group": "Noi de pe GitHub",
+  "url": "http://85.14.32.26:8800/udp/239.100.10.209:5000"
+ },
+ {
+  "name": "PROTV News[Geo-blocked]",
+  "group": "Noi de pe GitHub",
+  "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8"
+ },
+ {
+  "name": "Radio Romania Iasi",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
+ },
+ {
+  "name": "Radio Romania Oltenia-Craiova",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
+ },
+ {
+  "name": "Radio Romania Targu Mures",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8"
+ },
+ {
   "name": "Radio ZU",
   "group": "Noi de pe GitHub",
   "url": "https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8"
+ },
+ {
+  "name": "Roman TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8"
  },
  {
   "name": "ROTV Valencia",
@@ -1100,9 +1150,9 @@
   "url": "http://91.235.165.117:8001/play/a055/index.m3u8"
  },
  {
-  "name": "Viasat Kino (Ukraine) Romania",
+  "name": "Voyo Events [Not 24/7]",
   "group": "Noi de pe GitHub",
-  "url": "https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8"
+  "url": "http://89.45.22.101:8011/play/a001/index.m3u8"
  },
  {
   "name": "Voyo Sport 1",

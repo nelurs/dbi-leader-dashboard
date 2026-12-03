@@ -867,12 +867,12 @@
  {
   "name": "Acasa",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
+  "url": "http://91.235.165.117:8002/play/a024/index.m3u8"
  },
  {
   "name": "Acasa Gold",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
+  "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
  },
  {
   "name": "Alba Carolina TV",
@@ -925,6 +925,11 @@
   "url": "http://193.33.39.108:9023/play/a01b"
  },
  {
+  "name": "Digi 4K",
+  "group": "Noi de pe GitHub",
+  "url": "http://92.5.166.217:3000/direct/2467663593"
+ },
+ {
   "name": "Disney Channel (Bulgaria) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://87.120.179.187:8000/play/a010"
@@ -953,6 +958,16 @@
   "name": "FILMBOX+ Emotion Romania",
   "group": "Noi de pe GitHub",
   "url": "https://onyx1.mofta1.cfd/fboye/usergendlg8sl1ks0tv7sr8n.m3u8"
+ },
+ {
+  "name": "Formula 1 AntenaPlay[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
+ },
+ {
+  "name": "Formula 2 AntenaPlay[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8"
  },
  {
   "name": "Gorj TV",
@@ -1025,6 +1040,21 @@
   "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
  },
  {
+  "name": "Mooz Dance HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a07s/index.m3u8"
+ },
+ {
+  "name": "Mooz Hits",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a06g/index.m3u8"
+ },
+ {
+  "name": "Mooz Ro!",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a06f/index.m3u8"
+ },
+ {
   "name": "Music Channel SD (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a01u/index.m3u8"
@@ -1038,6 +1068,11 @@
   "name": "National TV2 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
+ },
+ {
+  "name": "NHL AntenaPlay[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
  },
  {
   "name": "Nick Jr. (Romania) (576i)",
@@ -1080,29 +1115,24 @@
   "url": "http://89.44.231.73:7000/primatv"
  },
  {
-  "name": "Pro Arena",
+  "name": "Pro Arena HD",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0"
- },
- {
-  "name": "Pro Cinema",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0"
+  "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
  },
  {
   "name": "PRO TV HD",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0"
+  "url": "http://91.235.165.117:8001/play/a08s/index.m3u8"
  },
  {
   "name": "PRO TV International",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0"
+  "url": "http://85.14.32.26:8800/udp/239.100.10.209:5000"
  },
  {
-  "name": "PROTV News",
+  "name": "PROTV News[Geo-blocked]",
   "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0"
+  "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8"
  },
  {
   "name": "Radio Romania Antena Satelor[Not 24/7]",
@@ -1110,14 +1140,34 @@
   "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
  },
  {
+  "name": "Radio Romania Iasi",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
+ },
+ {
+  "name": "Radio Romania Oltenia-Craiova",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
+ },
+ {
   "name": "Radio Romania Resita[Not 24/7]",
   "group": "Noi de pe GitHub",
   "url": "https://stream3.srr.ro/RadioResita/live/playlist.m3u8"
  },
  {
+  "name": "Radio Romania Targu Mures",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8"
+ },
+ {
   "name": "Radio ZU",
   "group": "Noi de pe GitHub",
   "url": "https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8"
+ },
+ {
+  "name": "Roman TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8"
  },
  {
   "name": "ROTV Valencia",
@@ -1133,6 +1183,11 @@
   "name": "Sangeorz TV",
   "group": "Noi de pe GitHub",
   "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
+ },
+ {
+  "name": "Shop On TV [Geo-blocked]",
+  "group": "Noi de pe GitHub",
+  "url": "https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8"
  },
  {
   "name": "Slager TV",
@@ -1215,14 +1270,9 @@
   "url": "http://91.235.165.117:8001/play/a055/index.m3u8"
  },
  {
-  "name": "Viasat Kino (Ukraine) Romania",
+  "name": "Voyo Events [Not 24/7]",
   "group": "Noi de pe GitHub",
-  "url": "https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8"
- },
- {
-  "name": "Voyo Events (576i) [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0"
+  "url": "http://89.45.22.101:8011/play/a001/index.m3u8"
  },
  {
   "name": "Voyo Sport 1",
