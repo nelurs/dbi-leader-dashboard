@@ -381,8 +381,6 @@ http://89.44.231.73:7000/eurosport2
 http://89.38.8.130:39419
 #EXTINF:-1 group-title="Noi de pe GitHub",Favorit TV2 (1080i)
 http://91.235.165.117:8002/play/a00o/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",FILMBOX+ Emotion Romania
-https://onyx1.mofta1.cfd/fboye/usergendlg8sl1ks0tv7sr8n.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Formula 1 AntenaPlay[Not 24/7]
 https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Formula 2 AntenaPlay[Not 24/7]

@@ -343,8 +343,10 @@ https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Chefi.ro HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Digi 4K
-http://92.5.166.217:3000/direct/2467663593
+#EXTINF:-1 group-title="Noi de pe GitHub",Cinemax 2 Central Europe
+http://193.33.39.108:9009/play/a024
+#EXTINF:-1 group-title="Noi de pe GitHub",Cinemax Central Europe
+http://193.33.39.108:9023/play/a01b
 #EXTINF:-1 group-title="Noi de pe GitHub",Disney Channel (Bulgaria) (576i)
 http://87.120.179.187:8000/play/a010
 #EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 1 Romania
@@ -369,12 +371,14 @@ http://91.235.165.117:8001/play/a08t/index.m3u8
 http://91.235.165.117:8001/play/a02f/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Impact TV (Romania)
 https://live.tvimpact.ro:8088/hevc/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",LiraTV
-https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",mditv (576i) [Not 24/7]
 http://91.235.165.117:8001/play/a01p/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Mireasa+
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV
+https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV English (576i)
+https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Mooz Dance HD
 http://91.235.165.117:8001/play/a07s/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Mooz Hits
@@ -393,8 +397,6 @@ https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
 http://91.235.165.117:8001/play/a038/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Nickelodeon (Romania) (576i)
 http://91.235.165.117:8001/play/a05z/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Nicktoons (Romania)
-http://91.235.165.117:8001/play/a061/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Prima Sport 1
 http://91.235.165.117:8001/play/a07x/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Prima Sport 2

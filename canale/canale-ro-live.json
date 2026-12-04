@@ -860,9 +860,14 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
  },
  {
-  "name": "Digi 4K",
+  "name": "Cinemax 2 Central Europe",
   "group": "Noi de pe GitHub",
-  "url": "http://92.5.166.217:3000/direct/2467663593"
+  "url": "http://193.33.39.108:9009/play/a024"
+ },
+ {
+  "name": "Cinemax Central Europe",
+  "group": "Noi de pe GitHub",
+  "url": "http://193.33.39.108:9023/play/a01b"
  },
  {
   "name": "Disney Channel (Bulgaria) (576i)",
@@ -925,11 +930,6 @@
   "url": "https://live.tvimpact.ro:8088/hevc/index.m3u8"
  },
  {
-  "name": "LiraTV",
-  "group": "Noi de pe GitHub",
-  "url": "https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8"
- },
- {
   "name": "mditv (576i) [Not 24/7]",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a01p/index.m3u8"
@@ -938,6 +938,16 @@
   "name": "Mireasa+",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
+ },
+ {
+  "name": "MISA TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+ },
+ {
+  "name": "MISA TV English (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
  },
  {
   "name": "Mooz Dance HD",
@@ -983,11 +993,6 @@
   "name": "Nickelodeon (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a05z/index.m3u8"
- },
- {
-  "name": "Nicktoons (Romania)",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a061/index.m3u8"
  },
  {
   "name": "Prima Sport 1",
