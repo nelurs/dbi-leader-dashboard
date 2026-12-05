@@ -915,6 +915,11 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
  },
  {
+  "name": "CineMaraton",
+  "group": "Noi de pe GitHub",
+  "url": "https://dokagents.site/live/cinemaraton/mono.m3u8"
+ },
+ {
   "name": "Cinemax 2 Central Europe",
   "group": "Noi de pe GitHub",
   "url": "http://193.33.39.108:9009/play/a024"
@@ -928,6 +933,16 @@
   "name": "Digi 4K",
   "group": "Noi de pe GitHub",
   "url": "http://92.5.166.217:3000/direct/2467663593"
+ },
+ {
+  "name": "Digi Animal World",
+  "group": "Noi de pe GitHub",
+  "url": "https://dokagents.site/live/digianimalw/mono.m3u8"
+ },
+ {
+  "name": "Digi Life",
+  "group": "Noi de pe GitHub",
+  "url": "https://dokagents.site/live/digilife/mono.m3u8"
  },
  {
   "name": "Disney Channel (Bulgaria) (576i)",
