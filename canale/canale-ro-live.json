@@ -90,11 +90,6 @@
   "url": "https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8"
  },
  {
-  "name": "Republika NEWS",
-  "group": "Altele",
-  "url": "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
- },
- {
   "name": "Retro TV",
   "group": "Altele",
   "url": "http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
@@ -318,6 +313,11 @@
   "name": "Banat TV",
   "group": "Generaliste",
   "url": "https://www.btv.ro/hls/banat-tv.m3u8"
+ },
+ {
+  "name": "Bihor TV",
+  "group": "Generaliste",
+  "url": "https://bihor-tv.ro/hls/bihortv.m3u8"
  },
  {
   "name": "Columna TV",
@@ -850,6 +850,16 @@
   "url": "https://dokagents.site/live/cinemaraton/mono.m3u8"
  },
  {
+  "name": "Cinemax 2 Central Europe",
+  "group": "Noi de pe GitHub",
+  "url": "http://193.33.39.108:9009/play/a024"
+ },
+ {
+  "name": "Cinemax Central Europe",
+  "group": "Noi de pe GitHub",
+  "url": "http://193.33.39.108:9023/play/a01b"
+ },
+ {
   "name": "Digi Animal World",
   "group": "Noi de pe GitHub",
   "url": "https://dokagents.site/live/digianimalw/mono.m3u8"
@@ -888,16 +898,6 @@
   "name": "Favorit TV2 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a00o/index.m3u8"
- },
- {
-  "name": "Formula 1 AntenaPlay[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
- },
- {
-  "name": "Formula 2 AntenaPlay[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8"
  },
  {
   "name": "Gorj TV",
@@ -988,11 +988,6 @@
   "name": "National TV2 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
- },
- {
-  "name": "NHL AntenaPlay[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
  },
  {
   "name": "Nick Jr. (Romania) (576i)",
@@ -1138,11 +1133,6 @@
   "name": "TLC (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08f/index.m3u8"
- },
- {
-  "name": "Traditional TV",
-  "group": "Noi de pe GitHub",
-  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
  },
  {
   "name": "Travel Mix 4K (576i)",
