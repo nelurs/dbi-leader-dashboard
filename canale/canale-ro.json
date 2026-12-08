@@ -985,7 +985,7 @@
   "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8"
  },
  {
-  "name": "H!t Music Channel (Romania) (576i)",
+  "name": "H!t Music Channel (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a01e/index.m3u8"
  },
@@ -1213,6 +1213,11 @@
   "name": "Slager TV",
   "group": "Noi de pe GitHub",
   "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8"
+ },
+ {
+  "name": "Smart TV (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
  },
  {
   "name": "Sport Extra",

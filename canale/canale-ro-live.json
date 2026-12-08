@@ -10,6 +10,11 @@
   "url": "https://www.bucovinatv.ro/proxy/video/playlist.m3u8"
  },
  {
+  "name": "Curier TV",
+  "group": "Altele",
+  "url": "http://curier-tv.duckdns.org:1935/live/curiertv/playlist.m3u8"
+ },
+ {
   "name": "HD365",
   "group": "Altele",
   "url": "https://netstreaming.eu/hd365.m3u8"
@@ -23,16 +28,6 @@
   "name": "Informația TV",
   "group": "Altele",
   "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8"
- },
- {
-  "name": "Kanal D2",
-  "group": "Altele",
-  "url": "https://stream2.kanald.ro/iphone/knd2-live.m3u8"
- },
- {
-  "name": "LLBN",
-  "group": "Altele",
-  "url": "https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream_1200_20240909T111516.m3u8"
  },
  {
   "name": "Light Channel",
@@ -88,6 +83,11 @@
   "name": "Realitatea Star",
   "group": "Altele",
   "url": "https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8"
+ },
+ {
+  "name": "Republika NEWS",
+  "group": "Altele",
+  "url": "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
  },
  {
   "name": "Retro TV",
@@ -685,11 +685,6 @@
   "url": "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8"
  },
  {
-  "name": "LLBN TV Romanian",
-  "group": "Religioase",
-  "url": "https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream.m3u8"
- },
- {
   "name": "RTN Chicago",
   "group": "Religioase",
   "url": "https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8"
@@ -820,6 +815,11 @@
   "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
  },
  {
+  "name": "Angelus TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://video.angelustv.ro/hls/angelustv.m3u8"
+ },
+ {
   "name": "Antena 3 CNN HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8"
@@ -848,16 +848,6 @@
   "name": "CineMaraton",
   "group": "Noi de pe GitHub",
   "url": "https://dokagents.site/live/cinemaraton/mono.m3u8"
- },
- {
-  "name": "Cinemax 2 Central Europe",
-  "group": "Noi de pe GitHub",
-  "url": "http://193.33.39.108:9009/play/a024"
- },
- {
-  "name": "Cinemax Central Europe",
-  "group": "Noi de pe GitHub",
-  "url": "http://193.33.39.108:9023/play/a01b"
  },
  {
   "name": "Digi Animal World",
@@ -905,7 +895,7 @@
   "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8"
  },
  {
-  "name": "H!t Music Channel (Romania) (576i)",
+  "name": "H!t Music Channel (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a01e/index.m3u8"
  },
@@ -1098,6 +1088,11 @@
   "name": "Slager TV",
   "group": "Noi de pe GitHub",
   "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8"
+ },
+ {
+  "name": "Smart TV (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
  },
  {
   "name": "Sport Extra",

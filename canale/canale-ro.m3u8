@@ -393,7 +393,7 @@ https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Gorj TV
 https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",H!t Music Channel (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",H!t Music Channel (576i)
 http://91.235.165.117:8001/play/a01e/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",History (Romania) (576i)
 http://91.235.165.117:8001/play/a08t/index.m3u8
@@ -485,6 +485,8 @@ https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Slager TV
 http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Smart TV (576i)
+https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Sport Extra
 http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Super TV (Romania)
