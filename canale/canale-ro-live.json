@@ -45,11 +45,6 @@
   "url": "https://live.nasul.tv/live/stream.m3u8"
  },
  {
-  "name": "Nova TV",
-  "group": "Altele",
-  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
- },
- {
   "name": "Privesc.EU",
   "group": "Altele",
   "url": "https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8"
@@ -375,11 +370,6 @@
   "url": "https://live.intermediatv.ro/ram/playlist.m3u8"
  },
  {
-  "name": "Kanal D",
-  "group": "Generaliste",
-  "url": "https://stream1.kanald.ro/iphone/knd-live.m3u8"
- },
- {
   "name": "Kapital TV",
   "group": "Generaliste",
   "url": "https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8"
@@ -438,11 +428,6 @@
   "name": "National TV",
   "group": "Generaliste",
   "url": "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
- },
- {
-  "name": "Nova TV Brasov",
-  "group": "Generaliste",
-  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
  },
  {
   "name": "PROFI 24 TV",
@@ -845,6 +830,11 @@
   "url": "http://92.83.151.161:8808/play/a049/index.m3u8"
  },
  {
+  "name": "AXN Spin (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8"
+ },
+ {
   "name": "Beauty ON (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8"
@@ -853,21 +843,6 @@
   "name": "Chefi.ro HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
- },
- {
-  "name": "CineMaraton",
-  "group": "Noi de pe GitHub",
-  "url": "https://dokagents.site/live/cinemaraton/mono.m3u8"
- },
- {
-  "name": "Digi Animal World",
-  "group": "Noi de pe GitHub",
-  "url": "https://dokagents.site/live/digianimalw/mono.m3u8"
- },
- {
-  "name": "Digi Life",
-  "group": "Noi de pe GitHub",
-  "url": "https://dokagents.site/live/digilife/mono.m3u8"
  },
  {
   "name": "Digi Sport 1 HD (1080i)",
@@ -888,11 +863,6 @@
   "name": "Digi Sport 4 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://92.83.151.161:8808/play/a04d/index.m3u8"
- },
- {
-  "name": "Digi World (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://dokagents.site/live/digiworld/mono.m3u8"
  },
  {
   "name": "Disney Channel (Bulgaria) (576i)",
@@ -965,9 +935,19 @@
   "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
  },
  {
+  "name": "MISA TV Czech (576i) [Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
+ },
+ {
   "name": "MISA TV English (576i)",
   "group": "Noi de pe GitHub",
   "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
+ },
+ {
+  "name": "MISA TV Hungarian (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
  },
  {
   "name": "Mooz Dance HD",
@@ -1025,11 +1005,6 @@
   "url": "http://91.235.165.117:8001/play/a061/index.m3u8"
  },
  {
-  "name": "Prima Comedy",
-  "group": "Noi de pe GitHub",
-  "url": "https://dokagents.site/live/primacomedy/mono.m3u8"
- },
- {
   "name": "Prima Sport 1",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a07x/index.m3u8"
@@ -1053,11 +1028,6 @@
   "name": "Pro Arena HD",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
- },
- {
-  "name": "Pro Cinema (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://dokagents.site/live/procinema/mono.m3u8"
  },
  {
   "name": "PRO TV HD",
@@ -1093,11 +1063,6 @@
   "name": "Roman TV",
   "group": "Noi de pe GitHub",
   "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8"
- },
- {
-  "name": "ROTV Valencia",
-  "group": "Noi de pe GitHub",
-  "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
  },
  {
   "name": "Salajeanul INFO",

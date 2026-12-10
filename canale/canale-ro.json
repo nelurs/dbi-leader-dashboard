@@ -880,11 +880,6 @@
   "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
  },
  {
-  "name": "AMC Europe Romania (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
- },
- {
   "name": "Angelus TV",
   "group": "Noi de pe GitHub",
   "url": "https://video.angelustv.ro/hls/angelustv.m3u8"
@@ -913,6 +908,11 @@
   "name": "AXN CEE Romania HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://92.83.151.161:8808/play/a049/index.m3u8"
+ },
+ {
+  "name": "AXN Spin (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8"
  },
  {
   "name": "Beauty ON (576i)",
@@ -1348,16 +1348,6 @@
   "name": "Viasat Kino (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a055/index.m3u8"
- },
- {
-  "name": "Voyo Events [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "http://89.45.22.101:8011/play/a001/index.m3u8"
- },
- {
-  "name": "Voyo Sport 1",
-  "group": "Noi de pe GitHub",
-  "url": "http://89.45.22.101:8011/play/1/index.m3u8"
  },
  {
   "name": "Warner TV (Romania) (576i)",
