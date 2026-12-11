@@ -379,8 +379,6 @@ http://193.33.39.108:9023/play/a01b
 https://dokagents.site/live/digianimalw/mono.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Digi Life
 https://dokagents.site/live/digilife/mono.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 1 HD (1080i)
-http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 2 (1080i)
 http://92.83.151.161:8808/play/a046/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 3 HD (1080i)
