@@ -45,11 +45,6 @@
   "url": "https://live.nasul.tv/live/stream.m3u8"
  },
  {
-  "name": "Nova TV",
-  "group": "Altele",
-  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
- },
- {
   "name": "Privesc.EU",
   "group": "Altele",
   "url": "https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8"
@@ -435,11 +430,6 @@
   "url": "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
  },
  {
-  "name": "Nova TV Brasov",
-  "group": "Generaliste",
-  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
- },
- {
   "name": "PROFI 24 TV",
   "group": "Generaliste",
   "url": "https://live.ro24tv.ro/hls/stream.m3u8"
@@ -448,11 +438,6 @@
   "name": "Qub TV",
   "group": "Generaliste",
   "url": "https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8"
- },
- {
-  "name": "Radio Moldova",
-  "group": "Generaliste",
-  "url": "https://radiolive.trm.md/hls_rma/actualitati.m3u8"
  },
  {
   "name": "Realitatea Sportiva",
@@ -720,11 +705,6 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8"
  },
  {
-  "name": "AntenaSport",
-  "group": "Sport",
-  "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
- },
- {
   "name": "NBA AntenaPlay",
   "group": "Sport",
   "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
@@ -853,16 +833,6 @@
   "name": "Chefi.ro HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
- },
- {
-  "name": "Cinemax 2 Central Europe",
-  "group": "Noi de pe GitHub",
-  "url": "http://193.33.39.108:9009/play/a024"
- },
- {
-  "name": "Cinemax Central Europe",
-  "group": "Noi de pe GitHub",
-  "url": "http://193.33.39.108:9023/play/a01b"
  },
  {
   "name": "Digi Sport 2 (1080i)",
