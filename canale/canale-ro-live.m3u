@@ -9,14 +9,12 @@ http://curier-tv.duckdns.org:1935/live/curiertv/playlist.m3u8
 https://netstreaming.eu/hd365.m3u8
 #EXTINF:-1 group-title="Altele",Inedit TV
 https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8
-#EXTINF:-1 group-title="Altele",Informația TV
-https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
-#EXTINF:-1 group-title="Altele",Light Channel
-http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 group-title="Altele",M9 TV
 https://netstreaming.eu/m9tv.m3u8
 #EXTINF:-1 group-title="Altele",Nașul TV
 https://live.nasul.tv/live/stream.m3u8
+#EXTINF:-1 group-title="Altele",Nova TV
+http://novapress.ro:2022/live/nova/playlist.m3u8
 #EXTINF:-1 group-title="Altele",Privesc.EU
 https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 #EXTINF:-1 group-title="Altele",Radio m2o TV
@@ -171,10 +169,14 @@ https://live.nasul.tv/live/stream.m3u8
 https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
 #EXTINF:-1 group-title="Generaliste",National TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
+#EXTINF:-1 group-title="Generaliste",Nova TV Brasov
+http://novapress.ro:2022/live/nova/playlist.m3u8
 #EXTINF:-1 group-title="Generaliste",PROFI 24 TV
 https://live.ro24tv.ro/hls/stream.m3u8
 #EXTINF:-1 group-title="Generaliste",Qub TV
 https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
+#EXTINF:-1 group-title="Generaliste",Radio Moldova
+https://radiolive.trm.md/hls_rma/actualitati.m3u8
 #EXTINF:-1 group-title="Generaliste",Realitatea Sportiva
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 group-title="Generaliste",România TV
@@ -297,8 +299,6 @@ https://livestream.a3sv.ro/master.m3u8
 https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
 #EXTINF:-1 group-title="Știri",Dotto TV
 https://live.dottotv.ro/index.m3u8
-#EXTINF:-1 group-title="Știri",Informatia TV
-https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
 #EXTINF:-1 group-title="Știri",JOB TV
 https://jobtvserver.eu/hls/stream.m3u8
 #EXTINF:-1 group-title="Știri",Observator News
@@ -411,8 +411,6 @@ http://91.235.165.117:8001/play/a08s/index.m3u8
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Iasi
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Oltenia-Craiova
-https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Targu Mures
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Radio ZU

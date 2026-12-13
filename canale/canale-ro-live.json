@@ -25,16 +25,6 @@
   "url": "https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8"
  },
  {
-  "name": "Informația TV",
-  "group": "Altele",
-  "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8"
- },
- {
-  "name": "Light Channel",
-  "group": "Altele",
-  "url": "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8"
- },
- {
   "name": "M9 TV",
   "group": "Altele",
   "url": "https://netstreaming.eu/m9tv.m3u8"
@@ -43,6 +33,11 @@
   "name": "Nașul TV",
   "group": "Altele",
   "url": "https://live.nasul.tv/live/stream.m3u8"
+ },
+ {
+  "name": "Nova TV",
+  "group": "Altele",
+  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
  },
  {
   "name": "Privesc.EU",
@@ -430,6 +425,11 @@
   "url": "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
  },
  {
+  "name": "Nova TV Brasov",
+  "group": "Generaliste",
+  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
+ },
+ {
   "name": "PROFI 24 TV",
   "group": "Generaliste",
   "url": "https://live.ro24tv.ro/hls/stream.m3u8"
@@ -438,6 +438,11 @@
   "name": "Qub TV",
   "group": "Generaliste",
   "url": "https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8"
+ },
+ {
+  "name": "Radio Moldova",
+  "group": "Generaliste",
+  "url": "https://radiolive.trm.md/hls_rma/actualitati.m3u8"
  },
  {
   "name": "Realitatea Sportiva",
@@ -745,11 +750,6 @@
   "url": "https://live.dottotv.ro/index.m3u8"
  },
  {
-  "name": "Informatia TV",
-  "group": "Știri",
-  "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8"
- },
- {
   "name": "JOB TV",
   "group": "Știri",
   "url": "https://jobtvserver.eu/hls/stream.m3u8"
@@ -1028,11 +1028,6 @@
   "name": "Radio Romania Iasi",
   "group": "Noi de pe GitHub",
   "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
- },
- {
-  "name": "Radio Romania Oltenia-Craiova",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
  },
  {
   "name": "Radio Romania Targu Mures",
