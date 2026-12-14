@@ -35,11 +35,6 @@
   "url": "https://live.nasul.tv/live/stream.m3u8"
  },
  {
-  "name": "Nova TV",
-  "group": "Altele",
-  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
- },
- {
   "name": "Privesc.EU",
   "group": "Altele",
   "url": "https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8"
@@ -340,11 +335,6 @@
   "url": "https://s2.netstreaming.eu/hd365.m3u8"
  },
  {
-  "name": "Hunedoara 1",
-  "group": "Generaliste",
-  "url": "https://netstreaming.eu/hd1.m3u8"
- },
- {
   "name": "Impact TV Dance",
   "group": "Generaliste",
   "url": "https://online.tvimpact.live/hls/dancetv.m3u8"
@@ -423,11 +413,6 @@
   "name": "National TV",
   "group": "Generaliste",
   "url": "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
- },
- {
-  "name": "Nova TV Brasov",
-  "group": "Generaliste",
-  "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
  },
  {
   "name": "PROFI 24 TV",
@@ -710,6 +695,11 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8"
  },
  {
+  "name": "AntenaSport",
+  "group": "Sport",
+  "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
+ },
+ {
   "name": "NBA AntenaPlay",
   "group": "Sport",
   "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
@@ -833,6 +823,11 @@
   "name": "Chefi.ro HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
+ },
+ {
+  "name": "Digi Sport 1 HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://92.83.151.161:8808/play/a041/index.m3u8"
  },
  {
   "name": "Digi Sport 2 (1080i)",
@@ -970,11 +965,6 @@
   "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
  },
  {
-  "name": "NHL AntenaPlay (576i) [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
- },
- {
   "name": "Nick Jr. (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a038/index.m3u8"
@@ -1053,6 +1043,11 @@
   "name": "Salajeanul INFO",
   "group": "Noi de pe GitHub",
   "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8"
+ },
+ {
+  "name": "Sangeorz TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
  },
  {
   "name": "Slager TV",
