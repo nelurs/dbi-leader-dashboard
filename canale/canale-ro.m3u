@@ -447,8 +447,8 @@ http://92.83.151.161:8808/play/a042/index.m3u8
 https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",National TV2 (1080i)
 http://91.235.165.117:8002/play/a098/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",NHL AntenaPlay (576i) [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",NHL AntenaPlay[Not 24/7]
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Nick Jr. (Romania) (576i)
 http://91.235.165.117:8001/play/a038/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Nickelodeon (Romania) (576i)
