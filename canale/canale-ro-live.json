@@ -255,6 +255,16 @@
   "url": "https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8"
  },
  {
+  "name": "Radio Romania Iasi",
+  "group": "General;Music",
+  "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8"
+ },
+ {
+  "name": "Radio Romania Targu Mures",
+  "group": "General;Music",
+  "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
+ },
+ {
   "name": "TVR Folclor",
   "group": "General;Music",
   "url": "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8"
@@ -595,6 +605,11 @@
   "url": "https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8"
  },
  {
+  "name": "Radio Chisinau",
+  "group": "Muzică",
+  "url": "https://radiochisinau.md/hls/RChisinau.m3u8"
+ },
+ {
   "name": "Radio Fx Net",
   "group": "Muzică",
   "url": "https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8"
@@ -915,26 +930,6 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
  },
  {
-  "name": "MISA TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
- },
- {
-  "name": "MISA TV Czech (576i) [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
- },
- {
-  "name": "MISA TV English (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
- },
- {
-  "name": "MISA TV Hungarian (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
- },
- {
   "name": "Mooz Dance HD",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a07s/index.m3u8"
@@ -1025,6 +1020,11 @@
   "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8"
  },
  {
+  "name": "Radio Romania Antena Satelor[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
+ },
+ {
   "name": "Radio Romania Iasi",
   "group": "Noi de pe GitHub",
   "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
@@ -1048,11 +1048,6 @@
   "name": "ROTV Valencia",
   "group": "Noi de pe GitHub",
   "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
- },
- {
-  "name": "Salajeanul INFO",
-  "group": "Noi de pe GitHub",
-  "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8"
  },
  {
   "name": "Sangeorz TV",
@@ -1103,11 +1098,6 @@
   "name": "TLC (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08f/index.m3u8"
- },
- {
-  "name": "Traditional TV",
-  "group": "Noi de pe GitHub",
-  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
  },
  {
   "name": "Travel Mix 4K (576i)",
