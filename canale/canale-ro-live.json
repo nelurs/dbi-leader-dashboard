@@ -605,11 +605,6 @@
   "url": "https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8"
  },
  {
-  "name": "Radio Chisinau",
-  "group": "Muzică",
-  "url": "https://radiochisinau.md/hls/RChisinau.m3u8"
- },
- {
   "name": "Radio Fx Net",
   "group": "Muzică",
   "url": "https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8"
@@ -910,6 +905,11 @@
   "url": "http://91.235.165.117:8001/play/a02f/index.m3u8"
  },
  {
+  "name": "IasiTV Life[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://tv.streambox.ro/hls/itv/index.m3u8"
+ },
+ {
   "name": "Impact TV (Romania)",
   "group": "Noi de pe GitHub",
   "url": "https://live.tvimpact.ro:8088/hevc/index.m3u8"
@@ -1050,6 +1050,11 @@
   "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
  },
  {
+  "name": "Salajeanul INFO",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8"
+ },
+ {
   "name": "Sangeorz TV",
   "group": "Noi de pe GitHub",
   "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
@@ -1098,6 +1103,11 @@
   "name": "TLC (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08f/index.m3u8"
+ },
+ {
+  "name": "Traditional TV",
+  "group": "Noi de pe GitHub",
+  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
  },
  {
   "name": "Travel Mix 4K (576i)",

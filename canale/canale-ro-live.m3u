@@ -241,8 +241,6 @@ https://media.noroc.tv/noroc/bitrate_1080p.m3u8
 https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
 #EXTINF:-1 group-title="Muzică",Party Mix
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
-#EXTINF:-1 group-title="Muzică",Radio Chisinau
-https://radiochisinau.md/hls/RChisinau.m3u8
 #EXTINF:-1 group-title="Muzică",Radio Fx Net
 https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 #EXTINF:-1 group-title="Muzică",Radio Romania 3Net
@@ -363,6 +361,8 @@ http://91.235.165.117:8001/play/a01e/index.m3u8
 http://91.235.165.117:8001/play/a08t/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Hora TV (576i)
 http://91.235.165.117:8001/play/a02f/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",IasiTV Life[Not 24/7]
+https://tv.streambox.ro/hls/itv/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Impact TV (Romania)
 https://live.tvimpact.ro:8088/hevc/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",LiraTV
@@ -419,6 +419,8 @@ https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
 https://twitch.n4ri.xyz/romantv__/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",ROTV Valencia
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Salajeanul INFO
+https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Sangeorz TV
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 #EXTINF:-1 group-title="Noi de pe GitHub",Slager TV
@@ -439,6 +441,8 @@ http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 http://88.212.7.14/live/fishing_hun/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",TLC (Romania) (576i)
 http://91.235.165.117:8001/play/a08f/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Traditional TV
+http://83.103.149.75:8085/udp/239.30.0.9:4000
 #EXTINF:-1 group-title="Noi de pe GitHub",Travel Mix 4K (576i)
 http://91.235.165.117:8001/play/a08c/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",TV Buzau
