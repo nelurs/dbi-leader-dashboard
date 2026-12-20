@@ -30,11 +30,6 @@
   "url": "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8"
  },
  {
-  "name": "M9 TV",
-  "group": "Altele",
-  "url": "https://netstreaming.eu/m9tv.m3u8"
- },
- {
   "name": "Nașul TV",
   "group": "Altele",
   "url": "https://live.nasul.tv/live/stream.m3u8"
@@ -348,16 +343,6 @@
   "name": "Favorit TV",
   "group": "Generaliste",
   "url": "https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8"
- },
- {
-  "name": "HD365 TV",
-  "group": "Generaliste",
-  "url": "https://s2.netstreaming.eu/hd365.m3u8"
- },
- {
-  "name": "Hunedoara 1",
-  "group": "Generaliste",
-  "url": "https://netstreaming.eu/hd1.m3u8"
  },
  {
   "name": "Impact TV Dance",
@@ -680,6 +665,16 @@
   "url": "https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8"
  },
  {
+  "name": "Credo TV",
+  "group": "Religioase",
+  "url": "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8"
+ },
+ {
+  "name": "RTN Chicago",
+  "group": "Religioase",
+  "url": "https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8"
+ },
+ {
   "name": "SperantaTV",
   "group": "Religioase",
   "url": "https://jstre.am/live/jsl:2gNjpghXRLE.m3u8"
@@ -793,11 +788,6 @@
   "name": "Acasa Gold",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
- },
- {
-  "name": "Alba Carolina TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
  },
  {
   "name": "Angelus TV",
@@ -1005,11 +995,6 @@
   "url": "http://91.235.165.117:8001/play/a05z/index.m3u8"
  },
  {
-  "name": "Nicktoons (Romania)",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a061/index.m3u8"
- },
- {
   "name": "Prima Sport 1",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a07x/index.m3u8"
@@ -1103,11 +1088,6 @@
   "name": "Super TV (Romania)",
   "group": "Noi de pe GitHub",
   "url": "http://iptv.supertv.ro:8000/play/a001/index.m3u8"
- },
- {
-  "name": "TeleM Botosani[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8"
  },
  {
   "name": "TeleMoldova + [Geo-blocked]",
