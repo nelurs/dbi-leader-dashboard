@@ -940,16 +940,6 @@
   "url": "http://193.33.39.108:9023/play/a01b"
  },
  {
-  "name": "Digi Animal World",
-  "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/digianimalw/manifest"
- },
- {
-  "name": "Digi Life",
-  "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/digilife/manifest"
- },
- {
   "name": "Digi Sport 1 HD",
   "group": "Noi de pe GitHub",
   "url": "http://92.83.151.161:8808/play/a041/index.m3u8"
@@ -968,11 +958,6 @@
   "name": "Digi Sport 4 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://92.83.151.161:8808/play/a04d/index.m3u8"
- },
- {
-  "name": "Digi World",
-  "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/digiworld/manifest"
  },
  {
   "name": "Disney Channel (Bulgaria) (576i)",
@@ -1140,11 +1125,6 @@
   "url": "http://91.235.165.117:8001/play/a061/index.m3u8"
  },
  {
-  "name": "Prima Comedy",
-  "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/primacomedy/manifest"
- },
- {
   "name": "Prima Sport 1",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a07x/index.m3u8"
@@ -1165,6 +1145,11 @@
   "url": "http://91.235.165.117:8001/play/a080/index.m3u8"
  },
  {
+  "name": "Prima Sport 5 HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
+ },
+ {
   "name": "Prima TV (Romania)",
   "group": "Noi de pe GitHub",
   "url": "http://89.44.231.73:7000/primatv"
@@ -1175,9 +1160,9 @@
   "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
  },
  {
-  "name": "Pro Cinema",
+  "name": "Pro Cinema (576i)",
   "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/procinema/manifest"
+  "url": "http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8"
  },
  {
   "name": "PRO TV HD",
