@@ -265,6 +265,11 @@
   "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8"
  },
  {
+  "name": "Radio Romania Oltenia-Craiova",
+  "group": "General;Music",
+  "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
+ },
+ {
   "name": "Radio Romania Targu Mures",
   "group": "General;Music",
   "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
@@ -318,6 +323,11 @@
   "name": "Banat TV",
   "group": "Generaliste",
   "url": "https://www.btv.ro/hls/banat-tv.m3u8"
+ },
+ {
+  "name": "Bihor TV",
+  "group": "Generaliste",
+  "url": "https://bihor-tv.ro/hls/bihortv.m3u8"
  },
  {
   "name": "Columna TV",
@@ -468,11 +478,6 @@
   "name": "Sens TV",
   "group": "Generaliste",
   "url": "https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8"
- },
- {
-  "name": "TV Arad",
-  "group": "Generaliste",
-  "url": "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8"
  },
  {
   "name": "TV1",
@@ -745,6 +750,11 @@
   "url": "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8"
  },
  {
+  "name": "Antena 3 Constanta",
+  "group": "Știri",
+  "url": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8"
+ },
+ {
   "name": "Antena 3 Suceava",
   "group": "Știri",
   "url": "https://livestream.a3sv.ro/master.m3u8"
@@ -785,21 +795,6 @@
   "url": "https://live.unutv.md/hls/unutv/index.m3u8"
  },
  {
-  "name": "Acasa",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8002/play/a024/index.m3u8"
- },
- {
-  "name": "Acasa Gold",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
- },
- {
-  "name": "Alba Carolina TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
- },
- {
   "name": "Angelus TV",
   "group": "Noi de pe GitHub",
   "url": "https://video.angelustv.ro/hls/angelustv.m3u8"
@@ -810,79 +805,9 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8"
  },
  {
-  "name": "Ardeal TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://kick.n4ri.xyz/ardealtv/index.m3u8"
- },
- {
-  "name": "AXN Black (United States) Romania (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a053/index.m3u8"
- },
- {
-  "name": "AXN CEE Romania",
-  "group": "Noi de pe GitHub",
-  "url": "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
- },
- {
-  "name": "AXN CEE Romania HD (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a049/index.m3u8"
- },
- {
-  "name": "AXN Spin (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8"
- },
- {
-  "name": "Beauty ON (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8"
- },
- {
   "name": "Chefi.ro HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
- },
- {
-  "name": "CineMaraton",
-  "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/cinemaraton/manifest"
- },
- {
-  "name": "Digi Sport 1 HD",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a041/index.m3u8"
- },
- {
-  "name": "Digi Sport 2 (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a046/index.m3u8"
- },
- {
-  "name": "Digi Sport 3 HD (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a048/index.m3u8"
- },
- {
-  "name": "Digi Sport 4 (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a04d/index.m3u8"
- },
- {
-  "name": "Disney Channel (Bulgaria) (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://87.120.179.187:8000/play/a010"
- },
- {
-  "name": "Diva (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a052/index.m3u8"
- },
- {
-  "name": "Exploris (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://89.38.8.130:39419"
  },
  {
   "name": "Favorit TV2 (1080i)",
@@ -890,14 +815,69 @@
   "url": "http://91.235.165.117:8002/play/a00o/index.m3u8"
  },
  {
-  "name": "Film Mania Romania",
+  "name": "Impact TV",
   "group": "Noi de pe GitHub",
-  "url": "https://live.colatvromania.com/filmmania/manifest"
+  "url": "https://live.tvimpact.ro:8088/hevc/index.m3u8"
  },
  {
-  "name": "Food Network (Romania) HD (1080i)",
+  "name": "National Geographic Wild HD (1080i)",
   "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a050/index.m3u8"
+  "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+ },
+ {
+  "name": "National TV2 (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
+ },
+ {
+  "name": "Traditional TV",
+  "group": "Noi de pe GitHub",
+  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
+ },
+ {
+  "name": "Pro Arena HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
+ },
+ {
+  "name": "PRO TV HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a08s/index.m3u8"
+ },
+ {
+  "name": "TVR 1 HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8"
+ },
+ {
+  "name": "TVR 2 HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8"
+ },
+ {
+  "name": "TVR 3 HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8"
+ },
+ {
+  "name": "LiraTV",
+  "group": "Noi de pe GitHub",
+  "url": "https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8"
+ },
+ {
+  "name": "MISA TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+ },
+ {
+  "name": "Radio ZU",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8"
+ },
+ {
+  "name": "ROTV Valencia",
+  "group": "Noi de pe GitHub",
+  "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
  },
  {
   "name": "Gorj TV",
@@ -905,12 +885,27 @@
   "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8"
  },
  {
+  "name": "Roman TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8"
+ },
+ {
+  "name": "Disney Channel (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://87.120.179.187:8000/play/a010"
+ },
+ {
+  "name": "Beauty ON (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8"
+ },
+ {
   "name": "H!t Music Channel (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a01e/index.m3u8"
  },
  {
-  "name": "History (Romania) (576i)",
+  "name": "History (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08t/index.m3u8"
  },
@@ -920,44 +915,9 @@
   "url": "http://91.235.165.117:8001/play/a02f/index.m3u8"
  },
  {
-  "name": "IasiTV Life[Not 24/7]",
+  "name": "MISA TV English (576i)",
   "group": "Noi de pe GitHub",
-  "url": "https://tv.streambox.ro/hls/itv/index.m3u8"
- },
- {
-  "name": "Impact TV (Romania)",
-  "group": "Noi de pe GitHub",
-  "url": "https://live.tvimpact.ro:8088/hevc/index.m3u8"
- },
- {
-  "name": "LiraTV",
-  "group": "Noi de pe GitHub",
-  "url": "https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8"
- },
- {
-  "name": "mditv (576i) [Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a01p/index.m3u8"
- },
- {
-  "name": "Mireasa+",
-  "group": "Noi de pe GitHub",
-  "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
- },
- {
-  "name": "Mooz Dance HD",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a07s/index.m3u8"
- },
- {
-  "name": "Mooz Hits",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a06g/index.m3u8"
- },
- {
-  "name": "Mooz Ro!",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a06f/index.m3u8"
+  "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
  },
  {
   "name": "Music Channel SD (576i)",
@@ -965,37 +925,17 @@
   "url": "http://91.235.165.117:8001/play/a01u/index.m3u8"
  },
  {
-  "name": "National Geographic (Romania) HD (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a042/index.m3u8"
- },
- {
-  "name": "National Geographic Wild (Romania)",
-  "group": "Noi de pe GitHub",
-  "url": "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
- },
- {
-  "name": "National TV2 (1080i)",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
- },
- {
-  "name": "NHL AntenaPlay[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
- },
- {
-  "name": "Nick Jr. (Romania) (576i)",
+  "name": "Nick Jr. (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a038/index.m3u8"
  },
  {
-  "name": "Nickelodeon (Romania) (576i)",
+  "name": "Nickelodeon (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a05z/index.m3u8"
  },
  {
-  "name": "Nicktoons (Romania)",
+  "name": "Nicktoons",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a061/index.m3u8"
  },
@@ -1020,64 +960,9 @@
   "url": "http://91.235.165.117:8001/play/a080/index.m3u8"
  },
  {
-  "name": "Pro Arena HD",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
- },
- {
-  "name": "PRO TV HD",
-  "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a08s/index.m3u8"
- },
- {
-  "name": "PROTV News[Geo-blocked]",
-  "group": "Noi de pe GitHub",
-  "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8"
- },
- {
-  "name": "Radio Romania Antena Satelor[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
- },
- {
-  "name": "Radio Romania Iasi",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
- },
- {
-  "name": "Radio Romania Targu Mures",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8"
- },
- {
-  "name": "Radio ZU",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8"
- },
- {
-  "name": "Roman TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8"
- },
- {
-  "name": "ROTV Valencia",
-  "group": "Noi de pe GitHub",
-  "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
- },
- {
   "name": "Sangeorz TV",
   "group": "Noi de pe GitHub",
   "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
- },
- {
-  "name": "Slager TV",
-  "group": "Noi de pe GitHub",
-  "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8"
- },
- {
-  "name": "Smart TV (576i)",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
  },
  {
   "name": "Sport Extra",
@@ -1085,39 +970,14 @@
   "url": "http://91.235.165.117:8001/play/a087/index.m3u8"
  },
  {
-  "name": "Super TV (Romania)",
+  "name": "Super TV",
   "group": "Noi de pe GitHub",
   "url": "http://iptv.supertv.ro:8000/play/a001/index.m3u8"
  },
  {
-  "name": "TeleM Botosani[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8"
- },
- {
-  "name": "TeleMoldova + [Geo-blocked]",
-  "group": "Noi de pe GitHub",
-  "url": "https://vdo.ssl-stream.com:3247/stream/play.m3u8"
- },
- {
-  "name": "The Fishing & Hunting Channel",
-  "group": "Noi de pe GitHub",
-  "url": "http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8"
- },
- {
-  "name": "The Fishing & Hunting Channel HD",
-  "group": "Noi de pe GitHub",
-  "url": "http://88.212.7.14/live/fishing_hun/index.m3u8"
- },
- {
-  "name": "TLC (Romania) (576i)",
+  "name": "TLC (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08f/index.m3u8"
- },
- {
-  "name": "Traditional TV",
-  "group": "Noi de pe GitHub",
-  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
  },
  {
   "name": "Travel Mix 4K (576i)",
@@ -1140,19 +1000,124 @@
   "url": "http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8"
  },
  {
-  "name": "TVR 1 HD (1080i)",
+  "name": "Viasat Kino (576i)",
   "group": "Noi de pe GitHub",
-  "url": "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8"
+  "url": "http://91.235.165.117:8001/play/a055/index.m3u8"
  },
  {
-  "name": "TVR 2 HD (1080i)",
+  "name": "Warner TV (576i)",
   "group": "Noi de pe GitHub",
-  "url": "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8"
+  "url": "http://91.235.165.117:8001/play/a08h/index.m3u8"
  },
  {
-  "name": "TVR 3 HD (1080i)",
+  "name": "Exploris (576i)",
   "group": "Noi de pe GitHub",
-  "url": "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8"
+  "url": "http://89.38.8.130:39419"
+ },
+ {
+  "name": "Acasa Gold",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
+ },
+ {
+  "name": "Acasa",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a024/index.m3u8"
+ },
+ {
+  "name": "Radio Romania Targu Mures",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8"
+ },
+ {
+  "name": "Radio Romania Oltenia-Craiova",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
+ },
+ {
+  "name": "Radio Romania Iasi",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
+ },
+ {
+  "name": "Smart TV (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
+ },
+ {
+  "name": "Mireasa+",
+  "group": "Noi de pe GitHub",
+  "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
+ },
+ {
+  "name": "AXN CEE Romania",
+  "group": "Noi de pe GitHub",
+  "url": "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+ },
+ {
+  "name": "Slager TV",
+  "group": "Noi de pe GitHub",
+  "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8"
+ },
+ {
+  "name": "The Fishing & Hunting Channel",
+  "group": "Noi de pe GitHub",
+  "url": "http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8"
+ },
+ {
+  "name": "The Fishing & Hunting Channel HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://88.212.7.14/live/fishing_hun/index.m3u8"
+ },
+ {
+  "name": "National Geographic Wild",
+  "group": "Noi de pe GitHub",
+  "url": "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+ },
+ {
+  "name": "Zece TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://zecetv.ilink.ro:8088/hls/live.m3u8"
+ },
+ {
+  "name": "Ardeal TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://kick.n4ri.xyz/ardealtv/index.m3u8"
+ },
+ {
+  "name": "Mooz Dance HD",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a07s/index.m3u8"
+ },
+ {
+  "name": "Mooz Hits",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a06g/index.m3u8"
+ },
+ {
+  "name": "Mooz Ro!",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a06f/index.m3u8"
+ },
+ {
+  "name": "Duck TV",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8002/play/a014/index.m3u8"
+ },
+ {
+  "name": "IasiTV Life[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://tv.streambox.ro/hls/itv/index.m3u8"
+ },
+ {
+  "name": "Radio Romania Antena Satelor[Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
+ },
+ {
+  "name": "mditv (576i) [Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "http://91.235.165.117:8001/play/a01p/index.m3u8"
  },
  {
   "name": "TVSat[Not 24/7]",
@@ -1160,24 +1125,24 @@
   "url": "http://89.38.8.130:39443"
  },
  {
-  "name": "UTV (Romania) HD (1080i)",
+  "name": "NHL AntenaPlay[Not 24/7]",
   "group": "Noi de pe GitHub",
-  "url": "http://92.83.151.161:8808/play/a054/index.m3u8"
+  "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
  },
  {
-  "name": "Viasat Kino (Romania) (576i)",
+  "name": "TeleM Botosani[Not 24/7]",
   "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a055/index.m3u8"
+  "url": "http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8"
  },
  {
-  "name": "Warner TV (Romania) (576i)",
+  "name": "PROTV News[Geo-blocked]",
   "group": "Noi de pe GitHub",
-  "url": "http://91.235.165.117:8001/play/a08h/index.m3u8"
+  "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8"
  },
  {
-  "name": "Zece TV",
+  "name": "TeleMoldova + [Geo-blocked]",
   "group": "Noi de pe GitHub",
-  "url": "https://zecetv.ilink.ro:8088/hls/live.m3u8"
+  "url": "https://vdo.ssl-stream.com:3247/stream/play.m3u8"
  },
  {
   "name": "Euronews România Ⓨ",

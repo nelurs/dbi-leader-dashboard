@@ -345,109 +345,89 @@ https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 https://realitatealive.md/tv/rlive.m3u8
 #EXTINF:-1 group-title="Știri",UNU TV
 https://live.unutv.md/hls/unutv/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Acasa
-http://91.235.165.117:8002/play/a024/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Acasa Gold
-http://91.235.165.117:8002/play/a026/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Alba Carolina TV
-https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",AXN CEE Romania HD (1080i)
+http://92.83.151.161:8808/play/a049/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Angelus TV
 https://video.angelustv.ro/hls/angelustv.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Antena 3 CNN HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Ardeal TV
-https://kick.n4ri.xyz/ardealtv/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",AXN Black (United States) Romania (576i)
-http://92.83.151.161:8808/play/a053/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",AXN CEE Romania
-https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",AXN CEE Romania HD (1080i)
-http://92.83.151.161:8808/play/a049/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",AXN Spin (576i)
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Beauty ON (576i)
-http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Chefi.ro HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",CineMaraton
-https://live.colatvromania.com/cinemaraton/manifest
-#EXTINF:-1 group-title="Noi de pe GitHub",Cinemax 2 Central Europe
-http://193.33.39.108:9009/play/a024
-#EXTINF:-1 group-title="Noi de pe GitHub",Cinemax Central Europe
-http://193.33.39.108:9023/play/a01b
-#EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 1 HD
-http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Favorit TV2 (1080i)
+http://91.235.165.117:8002/play/a00o/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Impact TV
+https://live.tvimpact.ro:8088/hevc/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",National Geographic Wild HD (1080i)
+https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",National TV2 (1080i)
+http://91.235.165.117:8002/play/a098/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Traditional TV
+http://83.103.149.75:8085/udp/239.30.0.9:4000
+#EXTINF:-1 group-title="Noi de pe GitHub",Alba Carolina TV
+https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Pro Arena HD
+http://91.235.165.117:8001/play/a082/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",PRO TV HD
+http://91.235.165.117:8001/play/a08s/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TVR 1 HD (1080i)
+https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TVR 2 HD (1080i)
+https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TVR 3 HD (1080i)
+https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 2 (1080i)
 http://92.83.151.161:8808/play/a046/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 3 HD (1080i)
 http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 4 (1080i)
 http://92.83.151.161:8808/play/a04d/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Disney Channel (Bulgaria) (576i)
-http://87.120.179.187:8000/play/a010
+#EXTINF:-1 group-title="Noi de pe GitHub",National Geographic HD (1080i)
+http://92.83.151.161:8808/play/a042/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Food Network HD (1080i)
+http://92.83.151.161:8808/play/a050/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Diva (1080i)
 http://92.83.151.161:8808/play/a052/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 1 Romania
-http://89.44.231.73:7000/eurosport
-#EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 2 Romania
-http://89.44.231.73:7000/eurosport2
-#EXTINF:-1 group-title="Noi de pe GitHub",Exploris (576i)
-http://89.38.8.130:39419
-#EXTINF:-1 group-title="Noi de pe GitHub",Favorit TV2 (1080i)
-http://91.235.165.117:8002/play/a00o/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Film Mania Romania
-https://live.colatvromania.com/filmmania/manifest
-#EXTINF:-1 group-title="Noi de pe GitHub",Food Network (Romania) HD (1080i)
-http://92.83.151.161:8808/play/a050/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",UTV HD (1080i)
+http://92.83.151.161:8808/play/a054/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Digi Sport 1 HD
+http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Prima Sport 5 HD (1080i)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",LiraTV
+https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV
+https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio ZU
+https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",ROTV Valencia
+https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Gorj TV
 https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Salajeanul INFO
+https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Roman TV
+https://twitch.n4ri.xyz/romantv__/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Disney Channel (576i)
+http://87.120.179.187:8000/play/a010
+#EXTINF:-1 group-title="Noi de pe GitHub",Beauty ON (576i)
+http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",H!t Music Channel (576i)
 http://91.235.165.117:8001/play/a01e/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",History (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",History (576i)
 http://91.235.165.117:8001/play/a08t/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Hora TV (576i)
 http://91.235.165.117:8001/play/a02f/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",IasiTV Life[Not 24/7]
-https://tv.streambox.ro/hls/itv/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Impact TV (Romania)
-https://live.tvimpact.ro:8088/hevc/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",LiraTV
-https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",mditv (576i) [Not 24/7]
-http://91.235.165.117:8001/play/a01p/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Mireasa Extra
-rtmp://stream1.antenaplay.ro/live/MireasaExtra
-#EXTINF:-1 group-title="Noi de pe GitHub",Mireasa+
-https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV
-https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV Czech (576i) [Not 24/7]
-https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",MISA TV English (576i)
 https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",MISA TV Hungarian (576i)
 https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Mooz Dance HD
-http://91.235.165.117:8001/play/a07s/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Mooz Hits
-http://91.235.165.117:8001/play/a06g/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Mooz Ro!
-http://91.235.165.117:8001/play/a06f/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Music Channel SD (576i)
 http://91.235.165.117:8001/play/a01u/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",National Geographic (Romania) HD (1080i)
-http://92.83.151.161:8808/play/a042/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",National Geographic Wild (Romania)
-https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",National TV2 (1080i)
-http://91.235.165.117:8002/play/a098/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",NHL AntenaPlay[Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Nick Jr. (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",Nick Jr. (576i)
 http://91.235.165.117:8001/play/a038/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Nickelodeon (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",Nickelodeon (576i)
 http://91.235.165.117:8001/play/a05z/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Nicktoons (Romania)
+#EXTINF:-1 group-title="Noi de pe GitHub",Nicktoons
 http://91.235.165.117:8001/play/a061/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Prima Sport 1
 http://91.235.165.117:8001/play/a07x/index.m3u8
@@ -457,88 +437,110 @@ http://91.235.165.117:8001/play/a07y/index.m3u8
 http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Prima Sport 4
 http://91.235.165.117:8001/play/a080/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Prima Sport 5 HD (1080i)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Prima TV (Romania)
-http://89.44.231.73:7000/primatv
-#EXTINF:-1 group-title="Noi de pe GitHub",Pro Arena HD
-http://91.235.165.117:8001/play/a082/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Pro Cinema (576i)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",PRO TV HD
-http://91.235.165.117:8001/play/a08s/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",PRO TV International
-http://85.14.32.26:8800/udp/239.100.10.209:5000
-#EXTINF:-1 group-title="Noi de pe GitHub",PROTV News[Geo-blocked]
-https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Antena Satelor[Not 24/7]
-https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Iasi
-https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Oltenia-Craiova
-https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Resita[Not 24/7]
-https://stream3.srr.ro/RadioResita/live/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Targu Mures
-https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Radio ZU
-https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Roman TV
-https://twitch.n4ri.xyz/romantv__/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",ROTV Valencia
-https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Salajeanul INFO
-https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Sangeorz TV
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
-#EXTINF:-1 group-title="Noi de pe GitHub",Shop On TV [Geo-blocked]
-https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Slager TV
-http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Smart TV (576i)
-https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Sport Extra
 http://91.235.165.117:8001/play/a087/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Super TV (Romania)
+#EXTINF:-1 group-title="Noi de pe GitHub",Super TV
 http://iptv.supertv.ro:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TeleM Botosani[Not 24/7]
-http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TeleMoldova + [Geo-blocked]
-https://vdo.ssl-stream.com:3247/stream/play.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",The Fishing & Hunting Channel
-http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",The Fishing & Hunting Channel HD
-http://88.212.7.14/live/fishing_hun/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TLC (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",TLC (576i)
 http://91.235.165.117:8001/play/a08f/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Traditional TV
-http://83.103.149.75:8085/udp/239.30.0.9:4000
 #EXTINF:-1 group-title="Noi de pe GitHub",Travel Mix 4K (576i)
 http://91.235.165.117:8001/play/a08c/index.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",TV Buzau
 http://78.96.33.89:8080
 #EXTINF:-1 group-title="Noi de pe GitHub",TV SE (576i)
 http://91.235.165.117:8001/play/a00p/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TV SUD[Geo-blocked]
-https://stream2.live-stream.ro/WebRTCApp/streams/118334672595255049029831.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",TVPlus Suceava
 http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TVR 1 HD (1080i)
-https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TVR 2 HD (1080i)
-https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TVR 3 HD (1080i)
-https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",TVSat[Not 24/7]
-http://89.38.8.130:39443
-#EXTINF:-1 group-title="Noi de pe GitHub",UTV (Romania) HD (1080i)
-http://92.83.151.161:8808/play/a054/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Viasat Kino (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",Viasat Kino (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
-#EXTINF:-1 group-title="Noi de pe GitHub",Warner TV (Romania) (576i)
+#EXTINF:-1 group-title="Noi de pe GitHub",Warner TV (576i)
 http://91.235.165.117:8001/play/a08h/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Exploris (576i)
+http://89.38.8.130:39419
+#EXTINF:-1 group-title="Noi de pe GitHub",PRO TV International
+http://85.14.32.26:8800/udp/239.100.10.209:5000
+#EXTINF:-1 group-title="Noi de pe GitHub",Acasa Gold
+http://91.235.165.117:8002/play/a026/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Acasa
+http://91.235.165.117:8002/play/a024/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Targu Mures
+https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Oltenia-Craiova
+https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Iasi
+https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Smart TV (576i)
+https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Pro Cinema (576i)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",AXN Black Romania (576i)
+http://92.83.151.161:8808/play/a053/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Film Mania Romania
+https://live.colatvromania.com/filmmania/manifest
+#EXTINF:-1 group-title="Noi de pe GitHub",Mireasa+
+https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",CineMaraton
+https://live.colatvromania.com/cinemaraton/manifest
+#EXTINF:-1 group-title="Noi de pe GitHub",AXN CEE Romania
+https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 1 Romania
+http://89.44.231.73:7000/eurosport
+#EXTINF:-1 group-title="Noi de pe GitHub",Eurosport 2 Romania
+http://89.44.231.73:7000/eurosport2
+#EXTINF:-1 group-title="Noi de pe GitHub",Cinemax 2 Central Europe
+http://193.33.39.108:9009/play/a024
+#EXTINF:-1 group-title="Noi de pe GitHub",Cinemax Central Europe
+http://193.33.39.108:9023/play/a01b
+#EXTINF:-1 group-title="Noi de pe GitHub",Slager TV
+http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",The Fishing & Hunting Channel
+http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",The Fishing & Hunting Channel HD
+http://88.212.7.14/live/fishing_hun/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Mireasa Extra
+rtmp://stream1.antenaplay.ro/live/MireasaExtra
+#EXTINF:-1 group-title="Noi de pe GitHub",National Geographic Wild
+https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Prima TV
+http://89.44.231.73:7000/primatv
 #EXTINF:-1 group-title="Noi de pe GitHub",Zece TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Ardeal TV
+https://kick.n4ri.xyz/ardealtv/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Mooz Dance HD
+http://91.235.165.117:8001/play/a07s/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Mooz Hits
+http://91.235.165.117:8001/play/a06g/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Mooz Ro!
+http://91.235.165.117:8001/play/a06f/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Duck TV
+http://91.235.165.117:8002/play/a014/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",IasiTV Life[Not 24/7]
+https://tv.streambox.ro/hls/itv/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Antena Satelor[Not 24/7]
+https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",mditv (576i) [Not 24/7]
+http://91.235.165.117:8001/play/a01p/index.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",MISA TV Czech (576i) [Not 24/7]
+https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Radio Romania Resita[Not 24/7]
+https://stream3.srr.ro/RadioResita/live/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TVSat[Not 24/7]
+http://89.38.8.130:39443
+#EXTINF:-1 group-title="Noi de pe GitHub",NHL AntenaPlay[Not 24/7]
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TeleM Botosani[Not 24/7]
+http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TV SUD[Geo-blocked]
+https://stream2.live-stream.ro/WebRTCApp/streams/118334672595255049029831.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",PROTV News[Geo-blocked]
+https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",TeleMoldova + [Geo-blocked]
+https://vdo.ssl-stream.com:3247/stream/play.m3u8
+#EXTINF:-1 group-title="Noi de pe GitHub",Shop On TV [Geo-blocked]
+https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",România TV Ⓖ
 https://livestream.romaniatv.net/clients/romaniatv/playlist.m3u8
 #EXTINF:-1 group-title="Noi de pe GitHub",Euronews România Ⓨ
