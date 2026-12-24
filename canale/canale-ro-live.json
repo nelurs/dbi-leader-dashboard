@@ -265,11 +265,6 @@
   "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8"
  },
  {
-  "name": "Radio Romania Oltenia-Craiova",
-  "group": "General;Music",
-  "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
- },
- {
   "name": "Radio Romania Targu Mures",
   "group": "General;Music",
   "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
@@ -323,11 +318,6 @@
   "name": "Banat TV",
   "group": "Generaliste",
   "url": "https://www.btv.ro/hls/banat-tv.m3u8"
- },
- {
-  "name": "Bihor TV",
-  "group": "Generaliste",
-  "url": "https://bihor-tv.ro/hls/bihortv.m3u8"
  },
  {
   "name": "Columna TV",
@@ -453,11 +443,6 @@
   "name": "PROFI 24 TV",
   "group": "Generaliste",
   "url": "https://live.ro24tv.ro/hls/stream.m3u8"
- },
- {
-  "name": "Qub TV",
-  "group": "Generaliste",
-  "url": "https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8"
  },
  {
   "name": "Radio Moldova",
@@ -808,6 +793,11 @@
   "name": "Acasa Gold",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
+ },
+ {
+  "name": "Alba Carolina TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
  },
  {
   "name": "Angelus TV",

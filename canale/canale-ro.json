@@ -1200,11 +1200,6 @@
   "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
  },
  {
-  "name": "Radio Romania Resita[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream3.srr.ro/RadioResita/live/playlist.m3u8"
- },
- {
   "name": "Radio Romania Targu Mures",
   "group": "Noi de pe GitHub",
   "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8"
