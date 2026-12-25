@@ -265,6 +265,11 @@
   "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8"
  },
  {
+  "name": "Radio Romania Oltenia-Craiova",
+  "group": "General;Music",
+  "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
+ },
+ {
   "name": "Radio Romania Targu Mures",
   "group": "General;Music",
   "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
@@ -795,11 +800,6 @@
   "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
  },
  {
-  "name": "Alba Carolina TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
- },
- {
   "name": "Angelus TV",
   "group": "Noi de pe GitHub",
   "url": "https://video.angelustv.ro/hls/angelustv.m3u8"
@@ -808,6 +808,11 @@
   "name": "Antena 3 CNN HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8"
+ },
+ {
+  "name": "Antena Stars (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8"
  },
  {
   "name": "Ardeal TV",
@@ -833,6 +838,26 @@
   "name": "Chefi.ro HD (1080i)",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
+ },
+ {
+  "name": "Digi Sport 1 HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8"
+ },
+ {
+  "name": "Digi Sport 2 HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8"
+ },
+ {
+  "name": "Digi Sport 3 (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8"
+ },
+ {
+  "name": "Digi Sport 4 (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8"
  },
  {
   "name": "Disney Channel (Bulgaria) (576i)",
@@ -895,14 +920,14 @@
   "url": "http://91.235.165.117:8001/play/a01p/index.m3u8"
  },
  {
+  "name": "Medika TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8"
+ },
+ {
   "name": "Mireasa+",
   "group": "Noi de pe GitHub",
   "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
- },
- {
-  "name": "MISA TV",
-  "group": "Noi de pe GitHub",
-  "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
  },
  {
   "name": "Mooz Dance HD",
@@ -980,6 +1005,11 @@
   "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
  },
  {
+  "name": "Prima TV (Romania) HD (1080i)",
+  "group": "Noi de pe GitHub",
+  "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8"
+ },
+ {
   "name": "Pro Arena HD",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a082/index.m3u8"
@@ -998,11 +1028,6 @@
   "name": "PROTV News[Geo-blocked]",
   "group": "Noi de pe GitHub",
   "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8"
- },
- {
-  "name": "Radio Romania Antena Satelor[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
  },
  {
   "name": "Radio Romania Iasi",
@@ -1088,11 +1113,6 @@
   "name": "TLC (Romania) (576i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a08f/index.m3u8"
- },
- {
-  "name": "Traditional TV",
-  "group": "Noi de pe GitHub",
-  "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000"
  },
  {
   "name": "Travel Mix 4K (576i)",
