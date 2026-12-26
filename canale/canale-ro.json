@@ -1092,7 +1092,7 @@
  {
   "name": "NHL AntenaPlay[Not 24/7]",
   "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
+  "url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8"
  },
  {
   "name": "Nick Jr. (Romania) (576i)",
@@ -1308,6 +1308,11 @@
   "name": "TVSat[Not 24/7]",
   "group": "Noi de pe GitHub",
   "url": "http://89.38.8.130:39443"
+ },
+ {
+  "name": "UTV (Romania)",
+  "group": "Noi de pe GitHub",
+  "url": "http://85.122.151.4:2323"
  },
  {
   "name": "Viasat Kino (Romania) (576i)",

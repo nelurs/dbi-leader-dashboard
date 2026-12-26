@@ -325,6 +325,11 @@
   "url": "https://www.btv.ro/hls/banat-tv.m3u8"
  },
  {
+  "name": "Bihor TV",
+  "group": "Generaliste",
+  "url": "https://bihor-tv.ro/hls/bihortv.m3u8"
+ },
+ {
   "name": "Columna TV",
   "group": "Generaliste",
   "url": "https://cdn.streamnet.pro/columnatv/live/playlist.m3u8"
@@ -385,11 +390,6 @@
   "url": "https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8"
  },
  {
-  "name": "Kiss TV",
-  "group": "Generaliste",
-  "url": "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8"
- },
- {
   "name": "M9TV Romania",
   "group": "Generaliste",
   "url": "https://netstreaming.eu/m9tv.m3u8"
@@ -448,6 +448,11 @@
   "name": "PROFI 24 TV",
   "group": "Generaliste",
   "url": "https://live.ro24tv.ro/hls/stream.m3u8"
+ },
+ {
+  "name": "Qub TV",
+  "group": "Generaliste",
+  "url": "https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8"
  },
  {
   "name": "Radio Moldova",
@@ -590,11 +595,6 @@
   "url": "https://online.tvimpact.live/hls/impact_tv2.m3u8"
  },
  {
-  "name": "Magic TV",
-  "group": "Muzică",
-  "url": "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
- },
- {
   "name": "Noroc TV",
   "group": "Muzică",
   "url": "https://media.noroc.tv/noroc/bitrate_1080p.m3u8"
@@ -623,11 +623,6 @@
   "name": "Radio Romania 3Net",
   "group": "Muzică",
   "url": "https://media.3netmedia.ro/hls/stream.m3u8"
- },
- {
-  "name": "Rock TV",
-  "group": "Muzică",
-  "url": "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8"
  },
  {
   "name": "Romantic FM",
@@ -800,6 +795,11 @@
   "url": "http://91.235.165.117:8002/play/a026/index.m3u8"
  },
  {
+  "name": "Alba Carolina TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
+ },
+ {
   "name": "Angelus TV",
   "group": "Noi de pe GitHub",
   "url": "https://video.angelustv.ro/hls/angelustv.m3u8"
@@ -930,6 +930,26 @@
   "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
  },
  {
+  "name": "MISA TV",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+ },
+ {
+  "name": "MISA TV Czech (576i) [Not 24/7]",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
+ },
+ {
+  "name": "MISA TV English (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
+ },
+ {
+  "name": "MISA TV Hungarian (576i)",
+  "group": "Noi de pe GitHub",
+  "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
+ },
+ {
   "name": "Mooz Dance HD",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8001/play/a07s/index.m3u8"
@@ -958,11 +978,6 @@
   "name": "National TV2 (1080i)",
   "group": "Noi de pe GitHub",
   "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
- },
- {
-  "name": "NHL AntenaPlay[Not 24/7]",
-  "group": "Noi de pe GitHub",
-  "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
  },
  {
   "name": "Nick Jr. (Romania) (576i)",
@@ -1153,6 +1168,11 @@
   "name": "TVSat[Not 24/7]",
   "group": "Noi de pe GitHub",
   "url": "http://89.38.8.130:39443"
+ },
+ {
+  "name": "UTV (Romania)",
+  "group": "Noi de pe GitHub",
+  "url": "http://85.122.151.4:2323"
  },
  {
   "name": "Viasat Kino (Romania) (576i)",
